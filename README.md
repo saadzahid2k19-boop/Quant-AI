@@ -8,7 +8,7 @@ about it all in a chat.
 Built for a made-up Malaysian grocery shop, *Kedai Runcit Maju Sdn Bhd*, with 8 suppliers, 32 purchase orders and
 36 invoices, some with problems planted on purpose so the checks can be measured.
 
-**Live demo:** coming soon
+**Live demo:** [quant-ai-bills.streamlit.app](https://quant-ai-bills.streamlit.app/) (loads the sample business automatically; the chat, email drafts and uploads use a free Gemini key, so they may pause if it's busy)
 
 ![Home dashboard](screenshots/home.png)
 
