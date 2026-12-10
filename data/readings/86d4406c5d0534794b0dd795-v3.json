@@ -1,0 +1,39 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Delima Beras Sdn Bhd",
+ "trading_name": "",
+ "supplier_tin": "C2054321870",
+ "supplier_registration_no": "201201007890 (998877-U)",
+ "supplier_sst_no": "",
+ "supplier_address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+ "supplier_bank": "Bank Islam 0801 3002 4567 89",
+ "invoice_number": "DB-INV-00286",
+ "invoice_date": "2026-10-06",
+ "due_date": "2026-11-05",
+ "payment_terms": "Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1006",
+ "currency": "RM",
+ "einvoice_uuid": "RKDH4GZENN6SMA6CMQTY98L1QF",
+ "subtotal": 748.0,
+ "sst_amount": 0.0,
+ "total": 748.0,
+ "has_qr_code": true,
+ "invoice_date_raw": "06/10/2026",
+ "due_date_raw": "05/11/2026",
+ "items": [
+  {
+   "description": "Fragrant rice 5kg (bag)",
+   "quantity": 24.0,
+   "unit_price": 24.5,
+   "amount": 588.0
+  },
+  {
+   "description": "Rice 10kg (bag)",
+   "quantity": 5.0,
+   "unit_price": 32.0,
+   "amount": 160.0
+  }
+ ]
+}

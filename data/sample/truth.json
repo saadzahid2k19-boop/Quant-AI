@@ -1,0 +1,1505 @@
+[
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Bintang Minuman Trading",
+   "supplier_tin": "IG23456789010",
+   "supplier_registration_no": "202003056789 (JM0912345-T)",
+   "supplier_sst_no": "W10-2004-32001234",
+   "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+   "supplier_bank": "Public Bank 3172 6609 21",
+   "invoice_number": "BM-INV-00176",
+   "invoice_date": "2026-11-24",
+   "due_date": "2026-12-24",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1003",
+   "currency": "MYR",
+   "einvoice_uuid": "7SAZVKN9LX47RW1SN3NP0QWPJJ",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Iced tea 500ml (carton of 24)",
+     "quantity": 12,
+     "unit_price": 31.2,
+     "amount": 374.4
+    },
+    {
+     "description": "Mineral water 1.5L (carton of 12)",
+     "quantity": 4,
+     "unit_price": 13.2,
+     "amount": 52.8
+    },
+    {
+     "description": "Cola 1.5L (carton of 12)",
+     "quantity": 2,
+     "unit_price": 38.4,
+     "amount": 76.8
+    }
+   ],
+   "subtotal": 504.0,
+   "sst_amount": 50.4,
+   "total": 554.4
+  },
+  "problems": [],
+  "photo": true,
+  "file": "invoice_01.jpg"
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Harmoni Packaging Sdn Bhd",
+   "supplier_tin": "C2276543120",
+   "supplier_registration_no": "201801023456 (1284567-W)",
+   "supplier_sst_no": "W10-1809-32004567",
+   "supplier_address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+   "supplier_bank": "RHB 2140 5500 3311 89",
+   "invoice_number": "HP-INV-00235",
+   "invoice_date": "2026-10-15",
+   "due_date": "2026-11-14",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1020",
+   "currency": "MYR",
+   "einvoice_uuid": "TTNTRNR8NCDATS3BCGQTEFLRZ6",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Cling film roll 300m",
+     "quantity": 4,
+     "unit_price": 28.5,
+     "amount": 114.0
+    },
+    {
+     "description": "Plastic bags (pack of 1000)",
+     "quantity": 5,
+     "unit_price": 45.0,
+     "amount": 225.0
+    },
+    {
+     "description": "Paper bags (pack of 500)",
+     "quantity": 12,
+     "unit_price": 62.0,
+     "amount": 744.0
+    }
+   ],
+   "subtotal": 1083.0,
+   "sst_amount": 108.3,
+   "total": 1191.3
+  },
+  "problems": [],
+  "file": "invoice_02.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Kenanga Logistik Sdn Bhd",
+   "supplier_tin": "C2245678910",
+   "supplier_registration_no": "201701045678 (1243210-D)",
+   "supplier_sst_no": "B16-1708-31008765",
+   "supplier_address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+   "supplier_bank": "AmBank 888 100 2345 6",
+   "invoice_number": "KL-INV-00339",
+   "invoice_date": "2026-11-03",
+   "due_date": "2026-12-03",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1023",
+   "currency": "MYR",
+   "einvoice_uuid": "AEVPFV7WUKQYWZHW4T49V5WQ19",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Cold-chain delivery run",
+     "quantity": 8,
+     "unit_price": 260.0,
+     "amount": 2080.0
+    }
+   ],
+   "subtotal": 2080.0,
+   "sst_amount": 166.4,
+   "total": 2246.4
+  },
+  "problems": [],
+  "file": "invoice_03.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Mutiara Tenusu Supplies Sdn Bhd",
+   "supplier_tin": "C2198764030",
+   "supplier_registration_no": "201501004567 (1129876-A)",
+   "supplier_sst_no": "",
+   "supplier_address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+   "supplier_bank": "CIMB 8010 2234 5567",
+   "invoice_number": "MT-INV-00155",
+   "invoice_date": "2026-10-12",
+   "due_date": "2026-11-11",
+   "payment_terms": "2/10 Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1018",
+   "currency": "MYR",
+   "einvoice_uuid": "UUBARCL20DW1DWEQ36SRC9G5KR",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Fresh milk 1L (carton of 12)",
+     "quantity": 6,
+     "unit_price": 66.0,
+     "amount": 396.0
+    }
+   ],
+   "subtotal": 396.0,
+   "sst_amount": 0.0,
+   "total": 396.0
+  },
+  "problems": [],
+  "file": "invoice_04.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Mutiara Tenusu Supplies Sdn Bhd",
+   "supplier_tin": "C2198764030",
+   "supplier_registration_no": "201501004567 (1129876-A)",
+   "supplier_sst_no": "",
+   "supplier_address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+   "supplier_bank": "CIMB 8010 2234 5567",
+   "invoice_number": "MT-INV-00139",
+   "invoice_date": "2026-10-06",
+   "due_date": "2026-11-05",
+   "payment_terms": "2/10 Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1002",
+   "currency": "MYR",
+   "einvoice_uuid": "B7A00AEFFHS2X0545F98BVF6BQ",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Butter 250g (box of 20)",
+     "quantity": 12,
+     "unit_price": 118.0,
+     "amount": 1416.0
+    },
+    {
+     "description": "Fresh milk 1L (carton of 12)",
+     "quantity": 6,
+     "unit_price": 66.0,
+     "amount": 396.0
+    },
+    {
+     "description": "Yoghurt 1L (carton of 6)",
+     "quantity": 4,
+     "unit_price": 39.6,
+     "amount": 158.4
+    }
+   ],
+   "subtotal": 1970.4,
+   "sst_amount": 0.0,
+   "total": 1970.4
+  },
+  "problems": [],
+  "file": "invoice_05.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Delima Beras Sdn Bhd",
+   "supplier_tin": "C2054321870",
+   "supplier_registration_no": "201201007890 (998877-U)",
+   "supplier_sst_no": "",
+   "supplier_address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+   "supplier_bank": "Bank Islam 0801 3002 4567 89",
+   "invoice_number": "DB-INV-00296",
+   "invoice_date": "2026-11-24",
+   "due_date": "2026-12-24",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1030",
+   "currency": "MYR",
+   "einvoice_uuid": "APKJFYT9G65F8VBN2NF4PC297L",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Rice 10kg (bag)",
+     "quantity": 2,
+     "unit_price": 32.0,
+     "amount": 64.0
+    },
+    {
+     "description": "Fragrant rice 5kg (bag)",
+     "quantity": 3,
+     "unit_price": 24.5,
+     "amount": 73.5
+    }
+   ],
+   "subtotal": 137.5,
+   "sst_amount": 0.0,
+   "total": 137.5
+  },
+  "problems": [],
+  "file": "invoice_06.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Cahaya Bersih Enterprise",
+   "supplier_tin": "IG34567890120",
+   "supplier_registration_no": "202101034567 (SA0567890-X)",
+   "supplier_sst_no": "",
+   "supplier_address": "15, Jalan Kenari 4, 47170 Puchong, Selangor",
+   "supplier_bank": "Hong Leong 0123 4500 9876",
+   "invoice_number": "CB-INV-00277",
+   "invoice_date": "2026-10-26",
+   "due_date": "2026-11-09",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1029",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Floor cleaner 5L",
+     "quantity": 5,
+     "unit_price": 24.9,
+     "amount": 124.5
+    },
+    {
+     "description": "Garbage bags (roll of 50)",
+     "quantity": 12,
+     "unit_price": 8.5,
+     "amount": 102.0
+    },
+    {
+     "description": "Dishwashing liquid 5L",
+     "quantity": 20,
+     "unit_price": 19.9,
+     "amount": 398.0
+    }
+   ],
+   "subtotal": 624.5,
+   "sst_amount": 0.0,
+   "total": 624.5
+  },
+  "problems": [
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_07.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Bintang Minuman Trading",
+   "supplier_tin": "IG23456789010",
+   "supplier_registration_no": "202003056789 (JM0912345-T)",
+   "supplier_sst_no": "W10-2004-32001234",
+   "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+   "supplier_bank": "CIMB 7600 4410 9921",
+   "invoice_number": "BM-INV-00183",
+   "invoice_date": "2026-10-25",
+   "due_date": "2026-11-24",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1019",
+   "currency": "MYR",
+   "einvoice_uuid": "25HPDY9KHZ4J25S2Z9JUJR6H8V",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Mineral water 1.5L (carton of 12)",
+     "quantity": 4,
+     "unit_price": 13.2,
+     "amount": 52.8
+    }
+   ],
+   "subtotal": 52.8,
+   "sst_amount": 5.28,
+   "total": 58.08
+  },
+  "problems": [
+   "BANK_CHANGED"
+  ],
+  "file": "invoice_08.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Segar Ladang Produce Sdn Bhd",
+   "supplier_tin": "C2310457820",
+   "supplier_registration_no": "201901012345 (1321456-K)",
+   "supplier_sst_no": "",
+   "supplier_address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+   "supplier_bank": "Maybank 5142 8833 0917",
+   "invoice_number": "SL-INV-00110",
+   "invoice_date": "2026-11-30",
+   "due_date": "2026-12-14",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1009",
+   "currency": "MYR",
+   "einvoice_uuid": "VK9T7N2H8A0BC91H7FLE521TR6",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Carrots (kg)",
+     "quantity": 3,
+     "unit_price": 2.9,
+     "amount": 8.7
+    }
+   ],
+   "subtotal": 8.7,
+   "sst_amount": 0.0,
+   "total": 8.7
+  },
+  "problems": [],
+  "file": "invoice_09.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Harmoni Packaging Sdn Bhd",
+   "supplier_tin": "C2276543120",
+   "supplier_registration_no": "201801023456 (1284567-W)",
+   "supplier_sst_no": "W10-1809-32004567",
+   "supplier_address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+   "supplier_bank": "RHB 2140 5500 3311 89",
+   "invoice_number": "HP-INV-00219",
+   "invoice_date": "2026-09-28",
+   "due_date": "2026-10-28",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1004",
+   "currency": "MYR",
+   "einvoice_uuid": "CETLH46TP2097W4WECTCTYVBJ1",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Plastic bags (pack of 1000)",
+     "quantity": 2,
+     "unit_price": 51.75,
+     "amount": 103.5
+    }
+   ],
+   "subtotal": 103.5,
+   "sst_amount": 10.35,
+   "total": 113.85
+  },
+  "problems": [
+   "PRICE_ABOVE_ORDER"
+  ],
+  "file": "invoice_10.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Delima Beras Sdn Bhd",
+   "supplier_tin": "C2054321870",
+   "supplier_registration_no": "201201007890 (998877-U)",
+   "supplier_sst_no": "",
+   "supplier_address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+   "supplier_bank": "Bank Islam 0801 3002 4567 89",
+   "invoice_number": "DB-INV-00286",
+   "invoice_date": "2026-10-06",
+   "due_date": "2026-11-05",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1006",
+   "currency": "MYR",
+   "einvoice_uuid": "RKDH4GZENN6SMA6CMQTY98L1QF",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Fragrant rice 5kg (bag)",
+     "quantity": 24,
+     "unit_price": 24.5,
+     "amount": 588.0
+    },
+    {
+     "description": "Rice 10kg (bag)",
+     "quantity": 5,
+     "unit_price": 32.0,
+     "amount": 160.0
+    }
+   ],
+   "subtotal": 748.0,
+   "sst_amount": 0.0,
+   "total": 748.0
+  },
+  "problems": [
+   "QUANTITY_ABOVE_ORDER"
+  ],
+  "file": "invoice_11.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Prima Supply Solutions",
+   "supplier_tin": "",
+   "supplier_registration_no": "",
+   "supplier_sst_no": "",
+   "supplier_address": "Unit 3-2, Jalan 1/27A, Kuala Lumpur",
+   "supplier_bank": "CIMB 7600 9911 2233",
+   "invoice_number": "INV-2026-0042",
+   "invoice_date": "2026-12-04",
+   "due_date": "2026-12-04",
+   "payment_terms": "Due on receipt",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Consultancy services",
+     "quantity": 1,
+     "unit_price": 5000.0,
+     "amount": 5000.0
+    }
+   ],
+   "subtotal": 5000.0,
+   "sst_amount": 0.0,
+   "total": 5000.0
+  },
+  "problems": [
+   "NO_PO",
+   "UNKNOWN_SUPPLIER",
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_12.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Mutiara Tenusu Supplies Sdn Bhd",
+   "supplier_tin": "C2198764030",
+   "supplier_registration_no": "201501004567 (1129876-A)",
+   "supplier_sst_no": "",
+   "supplier_address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+   "supplier_bank": "CIMB 8010 2234 5567",
+   "invoice_number": "MT-INV-00147",
+   "invoice_date": "2026-10-13",
+   "due_date": "2026-11-12",
+   "payment_terms": "2/10 Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1010",
+   "currency": "MYR",
+   "einvoice_uuid": "X369WGN2BSJBCNKQAUWYR7G7H8",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Yoghurt 1L (carton of 6)",
+     "quantity": 10,
+     "unit_price": 42.77,
+     "amount": 427.7
+    }
+   ],
+   "subtotal": 427.7,
+   "sst_amount": 0.0,
+   "total": 427.7
+  },
+  "problems": [
+   "PRICE_ABOVE_ORDER"
+  ],
+  "file": "invoice_13.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Delima Beras Sdn Bhd",
+   "supplier_tin": "C2054321870",
+   "supplier_registration_no": "201201007890 (998877-U)",
+   "supplier_sst_no": "",
+   "supplier_address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+   "supplier_bank": "Bank Islam 0801 3002 4567 89",
+   "invoice_number": "DB-INV-00293",
+   "invoice_date": "2026-10-28",
+   "due_date": "2026-11-27",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1022",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Rice 10kg (bag)",
+     "quantity": 3,
+     "unit_price": 32.0,
+     "amount": 96.0
+    },
+    {
+     "description": "Fragrant rice 5kg (bag)",
+     "quantity": 5,
+     "unit_price": 24.5,
+     "amount": 122.5
+    }
+   ],
+   "subtotal": 218.5,
+   "sst_amount": 0.0,
+   "total": 218.5
+  },
+  "problems": [
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_14.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Harmoni Packaging Sdn Bhd",
+   "supplier_tin": "C2276543120",
+   "supplier_registration_no": "201801023456 (1284567-W)",
+   "supplier_sst_no": "W10-1809-32004567",
+   "supplier_address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+   "supplier_bank": "RHB 2140 5500 3311 89",
+   "invoice_number": "HP-INV-00226",
+   "invoice_date": "2026-11-05",
+   "due_date": "2026-12-05",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1012",
+   "currency": "MYR",
+   "einvoice_uuid": "32JN1BGNYZH8X8NE6GBC86KNMH",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Plastic bags (pack of 1000)",
+     "quantity": 12,
+     "unit_price": 45.0,
+     "amount": 540.0
+    }
+   ],
+   "subtotal": 540.0,
+   "sst_amount": 54.0,
+   "total": 594.0
+  },
+  "problems": [],
+  "file": "invoice_15.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Segar Ladang Produce Sdn Bhd",
+   "supplier_tin": "C2310457820",
+   "supplier_registration_no": "201901012345 (1321456-K)",
+   "supplier_sst_no": "",
+   "supplier_address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+   "supplier_bank": "Maybank 5142 8833 0917",
+   "invoice_number": "SL-INV-00103",
+   "invoice_date": "2026-10-09",
+   "due_date": "2026-10-23",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1001",
+   "currency": "MYR",
+   "einvoice_uuid": "X9JCB6YVCBE6EVWJEE4ZCJXYF6",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Bananas (kg)",
+     "quantity": 5,
+     "unit_price": 3.5,
+     "amount": 17.5
+    },
+    {
+     "description": "Carrots (kg)",
+     "quantity": 4,
+     "unit_price": 2.9,
+     "amount": 11.6
+    },
+    {
+     "description": "Onions (kg)",
+     "quantity": 20,
+     "unit_price": 3.1,
+     "amount": 62.0
+    }
+   ],
+   "subtotal": 91.1,
+   "sst_amount": 0.0,
+   "total": 91.1
+  },
+  "problems": [],
+  "file": "invoice_16.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Mutiara Tenusu Supplies Sdn Bhd",
+   "supplier_tin": "C2198764030",
+   "supplier_registration_no": "201501004567 (1129876-A)",
+   "supplier_sst_no": "",
+   "supplier_address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+   "supplier_bank": "CIMB 8010 2234 5567",
+   "invoice_number": "MT-INV-00162",
+   "invoice_date": "2026-11-01",
+   "due_date": "2026-12-01",
+   "payment_terms": "2/10 Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1026",
+   "currency": "MYR",
+   "einvoice_uuid": "5B9ZAH22KRL0LWP039UTD6VHVK",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Fresh milk 1L (carton of 12)",
+     "quantity": 10,
+     "unit_price": 66.0,
+     "amount": 660.0
+    },
+    {
+     "description": "Butter 250g (box of 20)",
+     "quantity": 12,
+     "unit_price": 118.0,
+     "amount": 1416.0
+    },
+    {
+     "description": "Yoghurt 1L (carton of 6)",
+     "quantity": 3,
+     "unit_price": 39.6,
+     "amount": 118.8
+    }
+   ],
+   "subtotal": 2194.8,
+   "sst_amount": 0.0,
+   "total": 2194.8
+  },
+  "problems": [],
+  "file": "invoice_17.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Nusantara Snek Distributor",
+   "supplier_tin": "C2512345670",
+   "supplier_registration_no": "202201067890 (1456789-M)",
+   "supplier_sst_no": "W10-2203-32007890",
+   "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+   "supplier_bank": "Maybank 5643 2100 7788",
+   "invoice_number": "NS-INV-00379",
+   "invoice_date": "2026-11-12",
+   "due_date": "2026-11-26",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1032",
+   "currency": "MYR",
+   "einvoice_uuid": "X1FSNN0HXVT6X40FGKGJMMN1C5",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Biscuits 200g (carton of 24)",
+     "quantity": 3,
+     "unit_price": 57.6,
+     "amount": 172.8
+    },
+    {
+     "description": "Potato chips 60g (carton of 48)",
+     "quantity": 8,
+     "unit_price": 86.4,
+     "amount": 691.2
+    }
+   ],
+   "subtotal": 864.0,
+   "sst_amount": 86.4,
+   "total": 950.4
+  },
+  "problems": [],
+  "file": "invoice_18.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Nusantara Snek Distributor",
+   "supplier_tin": "C2512345670",
+   "supplier_registration_no": "202201067890 (1456789-M)",
+   "supplier_sst_no": "W10-2203-32007890",
+   "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+   "supplier_bank": "Maybank 5643 2100 7788",
+   "invoice_number": "NS-INV-00366",
+   "invoice_date": "2026-11-26",
+   "due_date": "2026-12-10",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1016",
+   "currency": "MYR",
+   "einvoice_uuid": "TVXP1ME087PH1BHGRS418DN0AG",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Biscuits 200g (carton of 24)",
+     "quantity": 20,
+     "unit_price": 57.6,
+     "amount": 1152.0
+    },
+    {
+     "description": "Potato chips 60g (carton of 48)",
+     "quantity": 5,
+     "unit_price": 86.4,
+     "amount": 432.0
+    }
+   ],
+   "subtotal": 1584.0,
+   "sst_amount": 158.4,
+   "total": 1742.4
+  },
+  "problems": [],
+  "file": "invoice_19.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Cahaya Bersih Enterprise",
+   "supplier_tin": "IG34567890120",
+   "supplier_registration_no": "202101034567 (SA0567890-X)",
+   "supplier_sst_no": "",
+   "supplier_address": "15, Jalan Kenari 4, 47170 Puchong, Selangor",
+   "supplier_bank": "Hong Leong 0123 4500 9876",
+   "invoice_number": "CB-INV-00260",
+   "invoice_date": "2026-10-16",
+   "due_date": "2026-10-30",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1013",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Dishwashing liquid 5L",
+     "quantity": 5,
+     "unit_price": 19.9,
+     "amount": 99.5
+    },
+    {
+     "description": "Garbage bags (roll of 50)",
+     "quantity": 6,
+     "unit_price": 8.5,
+     "amount": 51.0
+    },
+    {
+     "description": "Floor cleaner 5L",
+     "quantity": 8,
+     "unit_price": 24.9,
+     "amount": 199.2
+    }
+   ],
+   "subtotal": 349.7,
+   "sst_amount": 0.0,
+   "total": 359.7
+  },
+  "problems": [
+   "MATH_ERROR",
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_20.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Nusantara Snek Distributor",
+   "supplier_tin": "C2512345670",
+   "supplier_registration_no": "202201067890 (1456789-M)",
+   "supplier_sst_no": "W10-2203-32007890",
+   "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+   "supplier_bank": "Maybank 5643 2100 7788",
+   "invoice_number": "NS-INV-00370",
+   "invoice_date": "2026-10-05",
+   "due_date": "2026-10-19",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1024",
+   "currency": "MYR",
+   "einvoice_uuid": "ZZBZ10NZ0KMMF5UBQ9DLUB3EVF",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Peanuts 150g (carton of 36)",
+     "quantity": 12,
+     "unit_price": 61.2,
+     "amount": 734.4
+    }
+   ],
+   "subtotal": 734.4,
+   "sst_amount": 73.44,
+   "total": 807.84
+  },
+  "problems": [],
+  "file": "invoice_21.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Kenanga Logistik Sdn Bhd",
+   "supplier_tin": "C2245678910",
+   "supplier_registration_no": "201701045678 (1243210-D)",
+   "supplier_sst_no": "B16-1708-31008765",
+   "supplier_address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+   "supplier_bank": "AmBank 888 100 2345 6",
+   "invoice_number": "KL-INV-00329",
+   "invoice_date": "2026-10-29",
+   "due_date": "2026-11-28",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1007",
+   "currency": "MYR",
+   "einvoice_uuid": "J45NA08X5WPGHPR0FVWSBY8FC4",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Delivery run (Klang Valley)",
+     "quantity": 12,
+     "unit_price": 180.0,
+     "amount": 2160.0
+    },
+    {
+     "description": "Cold-chain delivery run",
+     "quantity": 6,
+     "unit_price": 260.0,
+     "amount": 1560.0
+    }
+   ],
+   "subtotal": 3720.0,
+   "sst_amount": 297.6,
+   "total": 4017.6
+  },
+  "problems": [],
+  "file": "invoice_22.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Cahaya Bersih Enterprise",
+   "supplier_tin": "IG34567890120",
+   "supplier_registration_no": "202101034567 (SA0567890-X)",
+   "supplier_sst_no": "",
+   "supplier_address": "15, Jalan Kenari 4, 47170 Puchong, Selangor",
+   "supplier_bank": "Hong Leong 0123 4500 9876",
+   "invoice_number": "CB-INV-00268",
+   "invoice_date": "2026-11-01",
+   "due_date": "2026-11-15",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1021",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Garbage bags (roll of 50)",
+     "quantity": 8,
+     "unit_price": 8.5,
+     "amount": 68.0
+    }
+   ],
+   "subtotal": 68.0,
+   "sst_amount": 0.0,
+   "total": 68.0
+  },
+  "problems": [
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_23.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Cahaya Bersih Enterprise",
+   "supplier_tin": "IG34567890120",
+   "supplier_registration_no": "202101034567 (SA0567890-X)",
+   "supplier_sst_no": "",
+   "supplier_address": "15, Jalan Kenari 4, 47170 Puchong, Selangor",
+   "supplier_bank": "Hong Leong 0123 4500 9876",
+   "invoice_number": "CB-INV-00256",
+   "invoice_date": "2026-11-09",
+   "due_date": "2026-11-23",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1005",
+   "currency": "MYR",
+   "einvoice_uuid": "",
+   "has_qr_code": false,
+   "items": [
+    {
+     "description": "Garbage bags (roll of 50)",
+     "quantity": 2,
+     "unit_price": 8.5,
+     "amount": 17.0
+    }
+   ],
+   "subtotal": 17.0,
+   "sst_amount": 0.0,
+   "total": 17.0
+  },
+  "problems": [
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_24.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Segar Ladang Produce Sdn Bhd",
+   "supplier_tin": "C2310457820",
+   "supplier_registration_no": "201901012345 (1321456-K)",
+   "supplier_sst_no": "",
+   "supplier_address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+   "supplier_bank": "Maybank 5142 8833 0917",
+   "invoice_number": "SL-INV-00115",
+   "invoice_date": "2026-10-08",
+   "due_date": "2026-10-22",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1017",
+   "currency": "MYR",
+   "einvoice_uuid": "TX829G4EC0L06L7D372U91VZ9U",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Pak choy (kg)",
+     "quantity": 10,
+     "unit_price": 3.8,
+     "amount": 38.0
+    },
+    {
+     "description": "Carrots (kg)",
+     "quantity": 3,
+     "unit_price": 2.9,
+     "amount": 8.7
+    },
+    {
+     "description": "Bananas (kg)",
+     "quantity": 10,
+     "unit_price": 3.5,
+     "amount": 35.0
+    }
+   ],
+   "subtotal": 81.7,
+   "sst_amount": 0.0,
+   "total": 81.7
+  },
+  "problems": [],
+  "file": "invoice_25.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Kenanga Logistik Sdn Bhd",
+   "supplier_tin": "C2245678910",
+   "supplier_registration_no": "201701045678 (1243210-D)",
+   "supplier_sst_no": "B16-1708-31008765",
+   "supplier_address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+   "supplier_bank": "AmBank 888 100 2345 6",
+   "invoice_number": "KL-INV-00344",
+   "invoice_date": "2026-10-31",
+   "due_date": "2026-11-30",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1031",
+   "currency": "MYR",
+   "einvoice_uuid": "V1EV5EZEJG15H4A06RUH5APKU0",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Cold-chain delivery run",
+     "quantity": 2,
+     "unit_price": 260.0,
+     "amount": 520.0
+    },
+    {
+     "description": "Delivery run (Klang Valley)",
+     "quantity": 2,
+     "unit_price": 180.0,
+     "amount": 360.0
+    }
+   ],
+   "subtotal": 880.0,
+   "sst_amount": 70.4,
+   "total": 950.4
+  },
+  "problems": [],
+  "file": "invoice_26.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Bintang Minuman Trading",
+   "supplier_tin": "IG23456789010",
+   "supplier_registration_no": "202003056789 (JM0912345-T)",
+   "supplier_sst_no": "W10-2004-32001234",
+   "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+   "supplier_bank": "Public Bank 3172 6609 21",
+   "invoice_number": "BM-INV-00186",
+   "invoice_date": "2026-10-10",
+   "due_date": "2026-11-09",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "",
+   "po_number": "PO-2026-1027",
+   "currency": "MYR",
+   "einvoice_uuid": "5B6CWGNMYPR68Q4MT1MV6S71XF",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Mineral water 1.5L (carton of 12)",
+     "quantity": 3,
+     "unit_price": 13.2,
+     "amount": 39.6
+    }
+   ],
+   "subtotal": 39.6,
+   "sst_amount": 3.96,
+   "total": 43.56
+  },
+  "problems": [
+   "EINVOICE_MISSING"
+  ],
+  "file": "invoice_27.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Segar Ladang Produce Sdn Bhd",
+   "supplier_tin": "C2310457820",
+   "supplier_registration_no": "201901012345 (1321456-K)",
+   "supplier_sst_no": "",
+   "supplier_address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+   "supplier_bank": "Maybank 5142 8833 0917",
+   "invoice_number": "SL-INV-00115",
+   "invoice_date": "2026-10-08",
+   "due_date": "2026-10-22",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1017",
+   "currency": "MYR",
+   "einvoice_uuid": "TX829G4EC0L06L7D372U91VZ9U",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Pak choy (kg)",
+     "quantity": 10,
+     "unit_price": 3.8,
+     "amount": 38.0
+    },
+    {
+     "description": "Carrots (kg)",
+     "quantity": 3,
+     "unit_price": 2.9,
+     "amount": 8.7
+    },
+    {
+     "description": "Bananas (kg)",
+     "quantity": 10,
+     "unit_price": 3.5,
+     "amount": 35.0
+    }
+   ],
+   "subtotal": 81.7,
+   "sst_amount": 0.0,
+   "total": 81.7
+  },
+  "problems": [
+   "DUPLICATE"
+  ],
+  "photo": true,
+  "file": "invoice_28.jpg"
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Nusantara Snek Distributor",
+   "supplier_tin": "C2512345670",
+   "supplier_registration_no": "202201067890 (1456789-M)",
+   "supplier_sst_no": "W10-2203-32007890",
+   "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+   "supplier_bank": "Maybank 5643 2100 7788",
+   "invoice_number": "NS-INV-00381",
+   "invoice_date": "2026-10-14",
+   "due_date": "2026-10-28",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1008",
+   "currency": "MYR",
+   "einvoice_uuid": "T7BPE3CMXJ6K9947FQ49UL98SV",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Potato chips 60g (carton of 48)",
+     "quantity": 5,
+     "unit_price": 86.4,
+     "amount": 432.0
+    },
+    {
+     "description": "Biscuits 200g (carton of 24)",
+     "quantity": 20,
+     "unit_price": 57.6,
+     "amount": 1152.0
+    },
+    {
+     "description": "Peanuts 150g (carton of 36)",
+     "quantity": 6,
+     "unit_price": 61.2,
+     "amount": 367.2
+    }
+   ],
+   "subtotal": 1951.2,
+   "sst_amount": 195.12,
+   "total": 2146.32
+  },
+  "problems": [],
+  "file": "invoice_29.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Segar Ladang Produce Sdn Bhd",
+   "supplier_tin": "C2310457820",
+   "supplier_registration_no": "201901012345 (1321456-K)",
+   "supplier_sst_no": "",
+   "supplier_address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+   "supplier_bank": "Maybank 5142 8833 0917",
+   "invoice_number": "SL-INV-00121",
+   "invoice_date": "2026-11-15",
+   "due_date": "2026-11-29",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1025",
+   "currency": "MYR",
+   "einvoice_uuid": "TGWFBKG3RQ79X51YXXJ77EC2YA",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Pak choy (kg)",
+     "quantity": 6,
+     "unit_price": 3.8,
+     "amount": 22.8
+    },
+    {
+     "description": "Carrots (kg)",
+     "quantity": 5,
+     "unit_price": 2.9,
+     "amount": 14.5
+    }
+   ],
+   "subtotal": 37.3,
+   "sst_amount": 0.0,
+   "total": 37.3
+  },
+  "problems": [],
+  "file": "invoice_30.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Delima Beras Sdn Bhd",
+   "supplier_tin": "C2054321870",
+   "supplier_registration_no": "201201007890 (998877-U)",
+   "supplier_sst_no": "",
+   "supplier_address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+   "supplier_bank": "Bank Islam 0801 3002 4567 89",
+   "invoice_number": "DB-INV-00289",
+   "invoice_date": "2026-11-23",
+   "due_date": "2026-12-23",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1014",
+   "currency": "MYR",
+   "einvoice_uuid": "GDJ5EGW1538Y3PZACNM25ZZ1NL",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Fragrant rice 5kg (bag)",
+     "quantity": 10,
+     "unit_price": 24.5,
+     "amount": 245.0
+    },
+    {
+     "description": "Rice 10kg (bag)",
+     "quantity": 3,
+     "unit_price": 32.0,
+     "amount": 96.0
+    }
+   ],
+   "subtotal": 341.0,
+   "sst_amount": 0.0,
+   "total": 341.0
+  },
+  "problems": [],
+  "file": "invoice_31.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Harmoni Packaging Sdn Bhd",
+   "supplier_tin": "C2276543120",
+   "supplier_registration_no": "201801023456 (1284567-W)",
+   "supplier_sst_no": "W10-1809-32004567",
+   "supplier_address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+   "supplier_bank": "RHB 2140 5500 3311 89",
+   "invoice_number": "HP-INV-00243",
+   "invoice_date": "2026-11-29",
+   "due_date": "2026-12-29",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1028",
+   "currency": "MYR",
+   "einvoice_uuid": "1DPJ099TDRA6Z4R2L2LWKS9JT9",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Paper bags (pack of 500)",
+     "quantity": 6,
+     "unit_price": 62.0,
+     "amount": 372.0
+    },
+    {
+     "description": "Plastic bags (pack of 1000)",
+     "quantity": 10,
+     "unit_price": 45.0,
+     "amount": 450.0
+    },
+    {
+     "description": "Cling film roll 300m",
+     "quantity": 12,
+     "unit_price": 28.5,
+     "amount": 342.0
+    }
+   ],
+   "subtotal": 1164.0,
+   "sst_amount": 116.4,
+   "total": 1280.4
+  },
+  "problems": [],
+  "file": "invoice_32.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Nusantara Snek Distributor",
+   "supplier_tin": "C2512345670",
+   "supplier_registration_no": "202201067890 (1456789-M)",
+   "supplier_sst_no": "W10-2203-32007890",
+   "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+   "supplier_bank": "Maybank 5643 2100 7788",
+   "invoice_number": "NS-INV-00365",
+   "invoice_date": "2026-10-14",
+   "due_date": "2026-10-28",
+   "payment_terms": "Net 14",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1008",
+   "currency": "MYR",
+   "einvoice_uuid": "T7BPE3CMXJ6K9947FQ49UL98SV",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Potato chips 60g (carton of 48)",
+     "quantity": 5,
+     "unit_price": 86.4,
+     "amount": 432.0
+    },
+    {
+     "description": "Biscuits 200g (carton of 24)",
+     "quantity": 20,
+     "unit_price": 57.6,
+     "amount": 1152.0
+    },
+    {
+     "description": "Peanuts 150g (carton of 36)",
+     "quantity": 6,
+     "unit_price": 61.2,
+     "amount": 367.2
+    }
+   ],
+   "subtotal": 1951.2,
+   "sst_amount": 195.12,
+   "total": 2146.32
+  },
+  "problems": [
+   "POSSIBLE_DUPLICATE"
+  ],
+  "file": "invoice_33.jpg",
+  "photo": true
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Bintang Minuman Trading",
+   "supplier_tin": "IG23456789010",
+   "supplier_registration_no": "202003056789 (JM0912345-T)",
+   "supplier_sst_no": "W10-2004-32001234",
+   "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+   "supplier_bank": "Public Bank 3172 6609 21",
+   "invoice_number": "BM-INV-00181",
+   "invoice_date": "2026-11-25",
+   "due_date": "2026-12-25",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1011",
+   "currency": "MYR",
+   "einvoice_uuid": "93B029LPP9PJQYMWWNPNGJRJFS",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Iced tea 500ml (carton of 24)",
+     "quantity": 2,
+     "unit_price": 31.2,
+     "amount": 62.4
+    }
+   ],
+   "subtotal": 62.4,
+   "sst_amount": 6.24,
+   "total": 68.64
+  },
+  "problems": [],
+  "file": "invoice_34.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Bintang Minuman Trading",
+   "supplier_tin": "IG23456789010",
+   "supplier_registration_no": "202003056789 (JM0912345-T)",
+   "supplier_sst_no": "W10-2004-32001234",
+   "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+   "supplier_bank": "Public Bank 3172 6609 21",
+   "invoice_number": "BM-INV-00176",
+   "invoice_date": "2026-11-24",
+   "due_date": "2026-12-24",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "PO-2026-1003",
+   "currency": "MYR",
+   "einvoice_uuid": "7SAZVKN9LX47RW1SN3NP0QWPJJ",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Iced tea 500ml (carton of 24)",
+     "quantity": 12,
+     "unit_price": 31.2,
+     "amount": 374.4
+    },
+    {
+     "description": "Mineral water 1.5L (carton of 12)",
+     "quantity": 4,
+     "unit_price": 13.2,
+     "amount": 52.8
+    },
+    {
+     "description": "Cola 1.5L (carton of 12)",
+     "quantity": 2,
+     "unit_price": 38.4,
+     "amount": 76.8
+    }
+   ],
+   "subtotal": 504.0,
+   "sst_amount": 50.4,
+   "total": 554.4
+  },
+  "problems": [
+   "DUPLICATE"
+  ],
+  "file": "invoice_35.jpg",
+  "photo": false
+ },
+ {
+  "fields": {
+   "document_type": "invoice",
+   "supplier_name": "Kenanga Logistik Sdn Bhd",
+   "supplier_tin": "C2245678910",
+   "supplier_registration_no": "201701045678 (1243210-D)",
+   "supplier_sst_no": "B16-1708-31008765",
+   "supplier_address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+   "supplier_bank": "AmBank 888 100 2345 6",
+   "invoice_number": "KL-INV-00331",
+   "invoice_date": "2026-11-15",
+   "due_date": "2026-12-15",
+   "payment_terms": "Net 30",
+   "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+   "buyer_tin": "C2493817650",
+   "po_number": "",
+   "currency": "MYR",
+   "einvoice_uuid": "WF1N8XSTHL1JXZ3M1PMEXV6GAY",
+   "has_qr_code": true,
+   "items": [
+    {
+     "description": "Delivery run (Klang Valley)",
+     "quantity": 2,
+     "unit_price": 180.0,
+     "amount": 360.0
+    }
+   ],
+   "subtotal": 360.0,
+   "sst_amount": 28.8,
+   "total": 388.8
+  },
+  "problems": [
+   "NO_PO"
+  ],
+  "file": "invoice_36.jpg",
+  "photo": false
+ }
+]

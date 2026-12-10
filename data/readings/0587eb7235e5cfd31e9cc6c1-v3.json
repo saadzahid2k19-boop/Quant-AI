@@ -1,0 +1,33 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Nusantara Snek Distributor",
+ "trading_name": "",
+ "supplier_tin": "C2512345670",
+ "supplier_registration_no": "202201067890 (1456789-M)",
+ "supplier_sst_no": "W10-2203-32007890",
+ "supplier_address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+ "supplier_bank": "Maybank 5643 2100 7788",
+ "invoice_number": "NS-INV-00370",
+ "invoice_date": "2026-10-05",
+ "due_date": "2026-10-19",
+ "payment_terms": "Net 14",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1024",
+ "currency": "RM",
+ "einvoice_uuid": "ZZBZ10NZ0KMMF5UBQ9DLUB3EVF",
+ "subtotal": 734.4,
+ "sst_amount": 73.44,
+ "total": 807.84,
+ "has_qr_code": true,
+ "invoice_date_raw": "05/10/2026",
+ "due_date_raw": "19/10/2026",
+ "items": [
+  {
+   "description": "Peanuts 150g (carton of 36)",
+   "quantity": 12.0,
+   "unit_price": 61.2,
+   "amount": 734.4
+  }
+ ]
+}

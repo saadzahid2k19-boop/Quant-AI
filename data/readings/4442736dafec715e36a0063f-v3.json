@@ -1,0 +1,33 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Bintang Minuman Trading",
+ "trading_name": "",
+ "supplier_tin": "IG23456789010",
+ "supplier_registration_no": "202003056789 (JM0912345-T)",
+ "supplier_sst_no": "W10-2004-32001234",
+ "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+ "supplier_bank": "CIMB 7600 4410 9921",
+ "invoice_number": "BM-INV-00183",
+ "invoice_date": "2026-10-25",
+ "due_date": "2026-11-24",
+ "payment_terms": "Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1019",
+ "currency": "RM",
+ "einvoice_uuid": "25HPDY9KHZ4J25S2Z9JUJR6H8V",
+ "subtotal": 52.8,
+ "sst_amount": 5.28,
+ "total": 58.08,
+ "has_qr_code": true,
+ "invoice_date_raw": "25/10/2026",
+ "due_date_raw": "24/11/2026",
+ "items": [
+  {
+   "description": "Mineral water 1.5L (carton of 12)",
+   "quantity": 4.0,
+   "unit_price": 13.2,
+   "amount": 52.8
+  }
+ ]
+}

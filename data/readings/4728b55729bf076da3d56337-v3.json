@@ -1,0 +1,33 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Prima Supply Solutions",
+ "trading_name": "",
+ "supplier_tin": "",
+ "supplier_registration_no": "",
+ "supplier_sst_no": "",
+ "supplier_address": "Unit 3-2, Jalan 1/27A, Kuala Lumpur",
+ "supplier_bank": "CIMB 7600 9911 2233",
+ "invoice_number": "INV-2026-0042",
+ "invoice_date": "2026-12-04",
+ "due_date": "2026-12-04",
+ "payment_terms": "Due on receipt",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "",
+ "currency": "RM",
+ "einvoice_uuid": "",
+ "subtotal": 5000.0,
+ "sst_amount": 0.0,
+ "total": 5000.0,
+ "has_qr_code": false,
+ "invoice_date_raw": "04/12/2026",
+ "due_date_raw": "04/12/2026",
+ "items": [
+  {
+   "description": "Consultancy services",
+   "quantity": 1.0,
+   "unit_price": 5000.0,
+   "amount": 5000.0
+  }
+ ]
+}

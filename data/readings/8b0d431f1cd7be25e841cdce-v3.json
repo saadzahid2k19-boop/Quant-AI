@@ -1,0 +1,33 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Bintang Minuman Trading",
+ "trading_name": "",
+ "supplier_tin": "IG23456789010",
+ "supplier_registration_no": "202003056789",
+ "supplier_sst_no": "W10-2004-32001234",
+ "supplier_address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+ "supplier_bank": "Public Bank 3172 6609 21",
+ "invoice_number": "BM-INV-00181",
+ "invoice_date": "2026-11-25",
+ "due_date": "2026-12-25",
+ "payment_terms": "Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1011",
+ "currency": "RM",
+ "einvoice_uuid": "93B029LPP9PJQYMWWNPNGJRJFS",
+ "subtotal": 62.4,
+ "sst_amount": 6.24,
+ "total": 68.64,
+ "has_qr_code": true,
+ "invoice_date_raw": "25/11/2026",
+ "due_date_raw": "25/12/2026",
+ "items": [
+  {
+   "description": "Iced tea 500ml (carton of 24)",
+   "quantity": 2.0,
+   "unit_price": 31.2,
+   "amount": 62.4
+  }
+ ]
+}

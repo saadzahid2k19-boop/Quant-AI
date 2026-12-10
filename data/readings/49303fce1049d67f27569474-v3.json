@@ -1,0 +1,45 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Cahaya Bersih Enterprise",
+ "trading_name": "",
+ "supplier_tin": "IG34567890120",
+ "supplier_registration_no": "202101034567 (SA0567890-X)",
+ "supplier_sst_no": "",
+ "supplier_address": "15, Jalan Kenari 4, 47100 Puchong, Selangor",
+ "supplier_bank": "Hong Leong 0123 4500 9876",
+ "invoice_number": "CB-INV-00260",
+ "invoice_date": "2026-10-16",
+ "due_date": "2026-10-30",
+ "payment_terms": "Net 14",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1013",
+ "currency": "RM",
+ "einvoice_uuid": "",
+ "subtotal": 349.7,
+ "sst_amount": 0.0,
+ "total": 359.7,
+ "has_qr_code": false,
+ "invoice_date_raw": "16/10/2026",
+ "due_date_raw": "30/10/2026",
+ "items": [
+  {
+   "description": "Dishwashing liquid 5L",
+   "quantity": 5.0,
+   "unit_price": 19.9,
+   "amount": 99.5
+  },
+  {
+   "description": "Garbage bags (roll of 50)",
+   "quantity": 6.0,
+   "unit_price": 8.5,
+   "amount": 51.0
+  },
+  {
+   "description": "Floor cleaner 5L",
+   "quantity": 8.0,
+   "unit_price": 24.9,
+   "amount": 199.2
+  }
+ ]
+}

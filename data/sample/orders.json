@@ -1,0 +1,531 @@
+[
+ {
+  "po_number": "PO-2026-1001",
+  "supplier": "Segar Ladang Produce Sdn Bhd",
+  "date": "2026-10-05",
+  "lines": [
+   {
+    "description": "Bananas (kg)",
+    "quantity": 5,
+    "unit_price": 3.5
+   },
+   {
+    "description": "Carrots (kg)",
+    "quantity": 4,
+    "unit_price": 2.9
+   },
+   {
+    "description": "Onions (kg)",
+    "quantity": 20,
+    "unit_price": 3.1
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1002",
+  "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+  "date": "2026-10-02",
+  "lines": [
+   {
+    "description": "Butter 250g (box of 20)",
+    "quantity": 12,
+    "unit_price": 118.0
+   },
+   {
+    "description": "Fresh milk 1L (carton of 12)",
+    "quantity": 6,
+    "unit_price": 66.0
+   },
+   {
+    "description": "Yoghurt 1L (carton of 6)",
+    "quantity": 4,
+    "unit_price": 39.6
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1003",
+  "supplier": "Bintang Minuman Trading",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "description": "Iced tea 500ml (carton of 24)",
+    "quantity": 12,
+    "unit_price": 31.2
+   },
+   {
+    "description": "Mineral water 1.5L (carton of 12)",
+    "quantity": 4,
+    "unit_price": 13.2
+   },
+   {
+    "description": "Cola 1.5L (carton of 12)",
+    "quantity": 2,
+    "unit_price": 38.4
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1004",
+  "supplier": "Harmoni Packaging Sdn Bhd",
+  "date": "2026-09-25",
+  "lines": [
+   {
+    "description": "Plastic bags (pack of 1000)",
+    "quantity": 2,
+    "unit_price": 45.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1005",
+  "supplier": "Cahaya Bersih Enterprise",
+  "date": "2026-11-07",
+  "lines": [
+   {
+    "description": "Garbage bags (roll of 50)",
+    "quantity": 2,
+    "unit_price": 8.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1006",
+  "supplier": "Delima Beras Sdn Bhd",
+  "date": "2026-10-03",
+  "lines": [
+   {
+    "description": "Fragrant rice 5kg (bag)",
+    "quantity": 20,
+    "unit_price": 24.5
+   },
+   {
+    "description": "Rice 10kg (bag)",
+    "quantity": 5,
+    "unit_price": 32.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1007",
+  "supplier": "Kenanga Logistik Sdn Bhd",
+  "date": "2026-10-25",
+  "lines": [
+   {
+    "description": "Delivery run (Klang Valley)",
+    "quantity": 12,
+    "unit_price": 180.0
+   },
+   {
+    "description": "Cold-chain delivery run",
+    "quantity": 6,
+    "unit_price": 260.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1008",
+  "supplier": "Nusantara Snek Distributor",
+  "date": "2026-10-10",
+  "lines": [
+   {
+    "description": "Potato chips 60g (carton of 48)",
+    "quantity": 5,
+    "unit_price": 86.4
+   },
+   {
+    "description": "Biscuits 200g (carton of 24)",
+    "quantity": 20,
+    "unit_price": 57.6
+   },
+   {
+    "description": "Peanuts 150g (carton of 36)",
+    "quantity": 6,
+    "unit_price": 61.2
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1009",
+  "supplier": "Segar Ladang Produce Sdn Bhd",
+  "date": "2026-11-28",
+  "lines": [
+   {
+    "description": "Carrots (kg)",
+    "quantity": 3,
+    "unit_price": 2.9
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1010",
+  "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+  "date": "2026-10-11",
+  "lines": [
+   {
+    "description": "Yoghurt 1L (carton of 6)",
+    "quantity": 10,
+    "unit_price": 39.6
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1011",
+  "supplier": "Bintang Minuman Trading",
+  "date": "2026-11-23",
+  "lines": [
+   {
+    "description": "Iced tea 500ml (carton of 24)",
+    "quantity": 2,
+    "unit_price": 31.2
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1012",
+  "supplier": "Harmoni Packaging Sdn Bhd",
+  "date": "2026-11-04",
+  "lines": [
+   {
+    "description": "Plastic bags (pack of 1000)",
+    "quantity": 12,
+    "unit_price": 45.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1013",
+  "supplier": "Cahaya Bersih Enterprise",
+  "date": "2026-10-14",
+  "lines": [
+   {
+    "description": "Dishwashing liquid 5L",
+    "quantity": 5,
+    "unit_price": 19.9
+   },
+   {
+    "description": "Garbage bags (roll of 50)",
+    "quantity": 6,
+    "unit_price": 8.5
+   },
+   {
+    "description": "Floor cleaner 5L",
+    "quantity": 8,
+    "unit_price": 24.9
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1014",
+  "supplier": "Delima Beras Sdn Bhd",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "description": "Fragrant rice 5kg (bag)",
+    "quantity": 10,
+    "unit_price": 24.5
+   },
+   {
+    "description": "Rice 10kg (bag)",
+    "quantity": 3,
+    "unit_price": 32.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1015",
+  "supplier": "Kenanga Logistik Sdn Bhd",
+  "date": "2026-11-14",
+  "lines": [
+   {
+    "description": "Delivery run (Klang Valley)",
+    "quantity": 2,
+    "unit_price": 180.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1016",
+  "supplier": "Nusantara Snek Distributor",
+  "date": "2026-11-24",
+  "lines": [
+   {
+    "description": "Biscuits 200g (carton of 24)",
+    "quantity": 20,
+    "unit_price": 57.6
+   },
+   {
+    "description": "Potato chips 60g (carton of 48)",
+    "quantity": 5,
+    "unit_price": 86.4
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1017",
+  "supplier": "Segar Ladang Produce Sdn Bhd",
+  "date": "2026-10-05",
+  "lines": [
+   {
+    "description": "Pak choy (kg)",
+    "quantity": 10,
+    "unit_price": 3.8
+   },
+   {
+    "description": "Carrots (kg)",
+    "quantity": 3,
+    "unit_price": 2.9
+   },
+   {
+    "description": "Bananas (kg)",
+    "quantity": 10,
+    "unit_price": 3.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1018",
+  "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+  "date": "2026-10-09",
+  "lines": [
+   {
+    "description": "Fresh milk 1L (carton of 12)",
+    "quantity": 6,
+    "unit_price": 66.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1019",
+  "supplier": "Bintang Minuman Trading",
+  "date": "2026-10-24",
+  "lines": [
+   {
+    "description": "Mineral water 1.5L (carton of 12)",
+    "quantity": 4,
+    "unit_price": 13.2
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1020",
+  "supplier": "Harmoni Packaging Sdn Bhd",
+  "date": "2026-10-12",
+  "lines": [
+   {
+    "description": "Cling film roll 300m",
+    "quantity": 4,
+    "unit_price": 28.5
+   },
+   {
+    "description": "Plastic bags (pack of 1000)",
+    "quantity": 5,
+    "unit_price": 45.0
+   },
+   {
+    "description": "Paper bags (pack of 500)",
+    "quantity": 12,
+    "unit_price": 62.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1021",
+  "supplier": "Cahaya Bersih Enterprise",
+  "date": "2026-10-29",
+  "lines": [
+   {
+    "description": "Garbage bags (roll of 50)",
+    "quantity": 8,
+    "unit_price": 8.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1022",
+  "supplier": "Delima Beras Sdn Bhd",
+  "date": "2026-10-25",
+  "lines": [
+   {
+    "description": "Rice 10kg (bag)",
+    "quantity": 3,
+    "unit_price": 32.0
+   },
+   {
+    "description": "Fragrant rice 5kg (bag)",
+    "quantity": 5,
+    "unit_price": 24.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1023",
+  "supplier": "Kenanga Logistik Sdn Bhd",
+  "date": "2026-10-31",
+  "lines": [
+   {
+    "description": "Cold-chain delivery run",
+    "quantity": 8,
+    "unit_price": 260.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1024",
+  "supplier": "Nusantara Snek Distributor",
+  "date": "2026-10-04",
+  "lines": [
+   {
+    "description": "Peanuts 150g (carton of 36)",
+    "quantity": 12,
+    "unit_price": 61.2
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1025",
+  "supplier": "Segar Ladang Produce Sdn Bhd",
+  "date": "2026-11-14",
+  "lines": [
+   {
+    "description": "Pak choy (kg)",
+    "quantity": 6,
+    "unit_price": 3.8
+   },
+   {
+    "description": "Carrots (kg)",
+    "quantity": 5,
+    "unit_price": 2.9
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1026",
+  "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+  "date": "2026-10-31",
+  "lines": [
+   {
+    "description": "Fresh milk 1L (carton of 12)",
+    "quantity": 10,
+    "unit_price": 66.0
+   },
+   {
+    "description": "Butter 250g (box of 20)",
+    "quantity": 12,
+    "unit_price": 118.0
+   },
+   {
+    "description": "Yoghurt 1L (carton of 6)",
+    "quantity": 3,
+    "unit_price": 39.6
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1027",
+  "supplier": "Bintang Minuman Trading",
+  "date": "2026-10-09",
+  "lines": [
+   {
+    "description": "Mineral water 1.5L (carton of 12)",
+    "quantity": 3,
+    "unit_price": 13.2
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1028",
+  "supplier": "Harmoni Packaging Sdn Bhd",
+  "date": "2026-11-27",
+  "lines": [
+   {
+    "description": "Paper bags (pack of 500)",
+    "quantity": 6,
+    "unit_price": 62.0
+   },
+   {
+    "description": "Plastic bags (pack of 1000)",
+    "quantity": 10,
+    "unit_price": 45.0
+   },
+   {
+    "description": "Cling film roll 300m",
+    "quantity": 12,
+    "unit_price": 28.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1029",
+  "supplier": "Cahaya Bersih Enterprise",
+  "date": "2026-10-25",
+  "lines": [
+   {
+    "description": "Floor cleaner 5L",
+    "quantity": 5,
+    "unit_price": 24.9
+   },
+   {
+    "description": "Garbage bags (roll of 50)",
+    "quantity": 12,
+    "unit_price": 8.5
+   },
+   {
+    "description": "Dishwashing liquid 5L",
+    "quantity": 20,
+    "unit_price": 19.9
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1030",
+  "supplier": "Delima Beras Sdn Bhd",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "description": "Rice 10kg (bag)",
+    "quantity": 2,
+    "unit_price": 32.0
+   },
+   {
+    "description": "Fragrant rice 5kg (bag)",
+    "quantity": 3,
+    "unit_price": 24.5
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1031",
+  "supplier": "Kenanga Logistik Sdn Bhd",
+  "date": "2026-10-28",
+  "lines": [
+   {
+    "description": "Cold-chain delivery run",
+    "quantity": 2,
+    "unit_price": 260.0
+   },
+   {
+    "description": "Delivery run (Klang Valley)",
+    "quantity": 2,
+    "unit_price": 180.0
+   }
+  ]
+ },
+ {
+  "po_number": "PO-2026-1032",
+  "supplier": "Nusantara Snek Distributor",
+  "date": "2026-11-09",
+  "lines": [
+   {
+    "description": "Biscuits 200g (carton of 24)",
+    "quantity": 3,
+    "unit_price": 57.6
+   },
+   {
+    "description": "Potato chips 60g (carton of 48)",
+    "quantity": 8,
+    "unit_price": 86.4
+   }
+  ]
+ }
+]

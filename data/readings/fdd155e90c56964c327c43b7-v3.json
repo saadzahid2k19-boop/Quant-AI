@@ -1,0 +1,45 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Mutiara Tenusu Supplies Sdn Bhd",
+ "trading_name": "",
+ "supplier_tin": "C2198764030",
+ "supplier_registration_no": "201501004567 (1129876-A)",
+ "supplier_sst_no": "",
+ "supplier_address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+ "supplier_bank": "CIMB 8010 2234 5567",
+ "invoice_number": "MT-INV-00139",
+ "invoice_date": "2026-10-06",
+ "due_date": "2026-11-05",
+ "payment_terms": "2/10 Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1002",
+ "currency": "RM",
+ "einvoice_uuid": "B7A00AEFFHS2X0545F98BVF6BQ",
+ "subtotal": 1970.4,
+ "sst_amount": 0.0,
+ "total": 1970.4,
+ "has_qr_code": true,
+ "invoice_date_raw": "06/10/2026",
+ "due_date_raw": "05/11/2026",
+ "items": [
+  {
+   "description": "Butter 250g (box of 20)",
+   "quantity": 12.0,
+   "unit_price": 118.0,
+   "amount": 1416.0
+  },
+  {
+   "description": "Fresh milk 1L (carton of 12)",
+   "quantity": 6.0,
+   "unit_price": 66.0,
+   "amount": 396.0
+  },
+  {
+   "description": "Yoghurt 1L (carton of 6)",
+   "quantity": 4.0,
+   "unit_price": 39.6,
+   "amount": 158.4
+  }
+ ]
+}

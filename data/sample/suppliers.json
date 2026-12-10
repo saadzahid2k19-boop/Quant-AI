@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Segar Ladang Produce Sdn Bhd",
+  "reg": "201901012345 (1321456-K)",
+  "tin": "C2310457820",
+  "sst": "",
+  "address": "Lot 8, Jalan Ladang, 43000 Kajang, Selangor",
+  "bank": "Maybank 5142 8833 0917",
+  "terms": "Net 14",
+  "sst_rate": 0.0,
+  "einvoice": true,
+  "items": {
+   "Tomatoes (kg)": 4.2,
+   "Pak choy (kg)": 3.8,
+   "Onions (kg)": 3.1,
+   "Bananas (kg)": 3.5,
+   "Carrots (kg)": 2.9
+  }
+ },
+ {
+  "name": "Mutiara Tenusu Supplies Sdn Bhd",
+  "reg": "201501004567 (1129876-A)",
+  "tin": "C2198764030",
+  "sst": "",
+  "address": "No. 5, Jalan Industri 2, 40400 Shah Alam, Selangor",
+  "bank": "CIMB 8010 2234 5567",
+  "terms": "2/10 Net 30",
+  "sst_rate": 0.0,
+  "einvoice": true,
+  "items": {
+   "Fresh milk 1L (carton of 12)": 66.0,
+   "Yoghurt 1L (carton of 6)": 39.6,
+   "Butter 250g (box of 20)": 118.0
+  }
+ },
+ {
+  "name": "Bintang Minuman Trading",
+  "reg": "202003056789 (JM0912345-T)",
+  "tin": "IG23456789010",
+  "sst": "W10-2004-32001234",
+  "address": "23, Jalan Perdana, 81200 Johor Bahru, Johor",
+  "bank": "Public Bank 3172 6609 21",
+  "terms": "Net 30",
+  "sst_rate": 0.1,
+  "einvoice": true,
+  "items": {
+   "Mineral water 1.5L (carton of 12)": 13.2,
+   "Cola 1.5L (carton of 12)": 38.4,
+   "Iced tea 500ml (carton of 24)": 31.2
+  }
+ },
+ {
+  "name": "Harmoni Packaging Sdn Bhd",
+  "reg": "201801023456 (1284567-W)",
+  "tin": "C2276543120",
+  "sst": "W10-1809-32004567",
+  "address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+  "bank": "RHB 2140 5500 3311 89",
+  "terms": "Net 30",
+  "sst_rate": 0.1,
+  "einvoice": true,
+  "items": {
+   "Plastic bags (pack of 1000)": 45.0,
+   "Paper bags (pack of 500)": 62.0,
+   "Cling film roll 300m": 28.5
+  }
+ },
+ {
+  "name": "Cahaya Bersih Enterprise",
+  "reg": "202101034567 (SA0567890-X)",
+  "tin": "IG34567890120",
+  "sst": "",
+  "address": "15, Jalan Kenari 4, 47170 Puchong, Selangor",
+  "bank": "Hong Leong 0123 4500 9876",
+  "terms": "Net 14",
+  "sst_rate": 0.0,
+  "einvoice": false,
+  "items": {
+   "Floor cleaner 5L": 24.9,
+   "Dishwashing liquid 5L": 19.9,
+   "Garbage bags (roll of 50)": 8.5
+  }
+ },
+ {
+  "name": "Delima Beras Sdn Bhd",
+  "reg": "201201007890 (998877-U)",
+  "tin": "C2054321870",
+  "sst": "",
+  "address": "Jalan Kilang Padi, 34200 Parit Buntar, Perak",
+  "bank": "Bank Islam 0801 3002 4567 89",
+  "terms": "Net 30",
+  "sst_rate": 0.0,
+  "einvoice": true,
+  "items": {
+   "Rice 10kg (bag)": 32.0,
+   "Fragrant rice 5kg (bag)": 24.5
+  }
+ },
+ {
+  "name": "Kenanga Logistik Sdn Bhd",
+  "reg": "201701045678 (1243210-D)",
+  "tin": "C2245678910",
+  "sst": "B16-1708-31008765",
+  "address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+  "bank": "AmBank 888 100 2345 6",
+  "terms": "Net 30",
+  "sst_rate": 0.08,
+  "einvoice": true,
+  "items": {
+   "Delivery run (Klang Valley)": 180.0,
+   "Cold-chain delivery run": 260.0
+  }
+ },
+ {
+  "name": "Nusantara Snek Distributor",
+  "reg": "202201067890 (1456789-M)",
+  "tin": "C2512345670",
+  "sst": "W10-2203-32007890",
+  "address": "8, Jalan Dagang 1, 56000 Cheras, Kuala Lumpur",
+  "bank": "Maybank 5643 2100 7788",
+  "terms": "Net 14",
+  "sst_rate": 0.1,
+  "einvoice": true,
+  "items": {
+   "Potato chips 60g (carton of 48)": 86.4,
+   "Biscuits 200g (carton of 24)": 57.6,
+   "Peanuts 150g (carton of 36)": 61.2
+  }
+ }
+]

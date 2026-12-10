@@ -1,0 +1,47 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Harmoni Packaging Sdn Bhd",
+ "trading_name": "",
+ "supplier_tin": "C2276543120",
+ "supplier_registration_no": "201801023456",
+ "supplier_sst_no": "W10-1809-32004567",
+ "supplier_address": "Lot 21, Kawasan Perindustrian Nilai, 71800 Nilai, Negeri Sembilan",
+ "supplier_bank": "RHB 2140 5500 3311 89",
+ "invoice_number": "HP-INV-00235",
+ "invoice_date": "2026-10-15",
+ "due_date": "2026-11-14",
+ "payment_terms": "Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "PO-2026-1020",
+ "currency": "RM",
+ "einvoice_uuid": "TTNTRNR8NCDATS3BCGQTEFLRZ6",
+ "subtotal": 1083.0,
+ "sst_amount": 108.3,
+ "total": 1191.3,
+ "has_qr_code": true,
+ "invoice_date_raw": "15/10/2026",
+ "due_date_raw": "14/11/2026",
+ "items": [
+  {
+   "description": "Cling film roll 300m",
+   "quantity": 4.0,
+   "unit_price": 28.5,
+   "amount": 114.0
+  },
+  {
+   "description": "Plastic bags (pack of 1000)",
+   "quantity": 5.0,
+   "unit_price": 45.0,
+   "amount": 225.0
+  },
+  {
+   "description": "Paper bags (pack of 500)",
+   "quantity": 12.0,
+   "unit_price": 62.0,
+   "amount": 744.0
+  }
+ ],
+ "uuid_rechecked": true,
+ "einvoice_uuid_first_read": "TTTRNR8NCDATS3BCGQTEFLRZ6"
+}

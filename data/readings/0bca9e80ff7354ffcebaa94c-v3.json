@@ -1,0 +1,33 @@
+{
+ "document_type": "invoice",
+ "supplier_name": "Kenanga Logistik Sdn Bhd",
+ "trading_name": "",
+ "supplier_tin": "C2245678910",
+ "supplier_registration_no": "201701045678 (1243210-D)",
+ "supplier_sst_no": "B16-1708-31008765",
+ "supplier_address": "No. 3, Jalan Pelabuhan, 42000 Port Klang, Selangor",
+ "supplier_bank": "AmBank 888 100 2345 6",
+ "invoice_number": "KL-INV-00331",
+ "invoice_date": "2026-11-15",
+ "due_date": "2026-12-15",
+ "payment_terms": "Net 30",
+ "buyer_name": "Kedai Runcit Maju Sdn Bhd",
+ "buyer_tin": "C2493817650",
+ "po_number": "",
+ "currency": "RM",
+ "einvoice_uuid": "WF1N8XSTHL1JXZ3M1PMEXV6GAY",
+ "subtotal": 360.0,
+ "sst_amount": 28.8,
+ "total": 388.8,
+ "has_qr_code": true,
+ "invoice_date_raw": "15/11/2026",
+ "due_date_raw": "15/12/2026",
+ "items": [
+  {
+   "description": "Delivery run (Klang Valley)",
+   "quantity": 2.0,
+   "unit_price": 180.0,
+   "amount": 360.0
+  }
+ ]
+}
