@@ -1,0 +1,11 @@
+config.json
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+data/receipts/
+data/inbox/
+data/quant.db
+data/*.txt
+error.log
